@@ -1,4 +1,6 @@
 ## Hi there 👋
+- 🔭 I’m currently working on quantum simulations. I am doing my DPhil in Physics at Oxford University
+- 🌱 I’m currently learning Git and GitHub to be part of multiple projects world wide 😄
 
 <!--
 **Butterc0p/Butterc0p** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
